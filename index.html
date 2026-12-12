@@ -70,6 +70,7 @@ a{color:inherit}
 .art .lead{font-size:1.3rem;line-height:1.45;margin:0 0 1.2rem}
 .more{max-height:0;overflow:hidden;transition:max-height .6s ease}
 .more p{margin:0 0 1rem}
+.arti{background:rgba(255,255,255,.6);border-radius:20px;padding:22px;margin:0 0 1.4rem}.arti h3{font-size:1.6rem;line-height:1.15;text-align:center;margin-bottom:1rem}.arti p{text-align:justify;hyphens:auto}.arti .firma{text-align:right;font-style:italic;font-weight:500}.arti .fts{font-size:.85rem;text-align:left;margin:0;overflow-wrap:anywhere}.why{font-weight:800}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4rem}
 .btn{border:2px solid #0F2E3D;background:transparent;color:#0F2E3D;border-radius:999px;padding:12px 22px;font:500 1rem "DM Sans",sans-serif;cursor:pointer;text-decoration:none;transition:background .2s,color .2s,transform .2s}
 .btn:hover{background:#0F2E3D;color:#fff;transform:scale(1.05)}
@@ -233,7 +234,7 @@ var P=[
  {n:"Fabrizio Mormontoy Guia",r:"Ingeniería de Sistemas · UNTELS",c:"#F5CDBF",
   t:"Cuando la distancia decide",
   lead:"Acceso desigual a la salud reproductiva y aborto clandestino en las regiones del Perú: Lima y Callao, norte, centro, sur y oriente.",
-  x:'<div class="bars" aria-label="Porcentaje de mujeres de 18 a 49 años que refiere haberse realizado un aborto, por macrorregión"><p>Mujeres de 18 a 49 años que refieren haber abortado, según el infográfico de la portada:</p><div class="bar" style="--w:26%"><b>Oriente</b><i></i><u>26%</u></div><div class="bar" style="--w:21%"><b>Sur</b><i></i><u>21%</u></div><div class="bar" style="--w:19%"><b>Centro</b><i></i><u>19%</u></div><div class="bar" style="--w:17%"><b>Lima y Callao</b><i></i><u>17%</u></div><div class="bar" style="--w:14%"><b>Norte</b><i></i><u>14%</u></div></div>',
+  x:'<div class="bars" aria-label="Porcentaje de mujeres de 18 a 49 años que refiere haberse realizado un aborto, por macrorregión"><p>Mujeres de 18 a 49 años que refieren haber abortado, según la encuesta IOP-PUCP para Promsex (2018, zonas urbanas):</p><div class="bar" style="--w:26%"><b>Oriente</b><i></i><u>26%</u></div><div class="bar" style="--w:21%"><b>Sur</b><i></i><u>21%</u></div><div class="bar" style="--w:19%"><b>Centro</b><i></i><u>19%</u></div><div class="bar" style="--w:17%"><b>Lima y Callao</b><i></i><u>17%</u></div><div class="bar" style="--w:14%"><b>Norte</b><i></i><u>14%</u></div></div>',
   b:["Fabrizio compara cómo cambian las cifras y las condiciones entre regiones, y por qué. Revisa factores como la distancia a los servicios de salud, la escasez de personal capacitado, la falta de información y la pobreza, y qué consecuencias tiene para las mujeres no recibir atención segura y oportuna.","Lo considera necesario porque el debate suele centrarse en Lima, mientras que en las provincias las mujeres enfrentan más obstáculos y menos recursos. Conocer esa realidad permite discutirlo con datos."],
   yt:"https://www.youtube.com/watch?v=BRLrf5psMd8"}
 ];
@@ -261,12 +262,114 @@ $("#people").innerHTML=P.map(function(p,i){
     '<em>Leer su subtema</em></a>';
 }).join("");
 
+var ART=[
+ {
+  "t": "Una excepción difícil de ejercer",
+  "p": [
+   "¿Sabías que en el Perú el aborto solo deja de ser delito en un caso: cuando está en riesgo la vida o la salud de la gestante? Bienvenidos a la revista «Entre la vida y el derecho». En este artículo se explicarán las principales deficiencias de la regulación del aborto en nuestro país.",
+   "En primer lugar, la ley contempla una sola excepción. El artículo 119 del Código Penal permite el aborto terapéutico cuando lo practica un médico, con consentimiento, y es el único medio para salvar la vida de la gestante o evitarle un mal grave y permanente en su salud. En los demás casos, el artículo 114 sanciona a la mujer que se provoca un aborto o permite que otro se lo practique, con hasta dos años de prisión o servicios comunitarios.",
+   "En segundo lugar, el embarazo por violación no está exceptuado. El artículo 120 le fija una pena menor, de hasta tres meses, cuando la violación ocurre fuera del matrimonio y ha sido denunciada o investigada, pero sigue siendo delito. Quienes piden cambiar la norma señalan que esto afecta sobre todo a niñas y adolescentes; quienes la respaldan sostienen que el concebido también debe ser protegido.",
+   "Por último, existen obstáculos para aplicar lo que la ley sí permite. En 2021, la Defensoría del Pueblo supervisó 109 establecimientos de 13 regiones y halló que la guía de aborto terapéutico era desconocida en el 71 % de los de primer nivel y en el 49 % de los de segundo nivel. Además, el Perú ha sido observado por comités de las Naciones Unidas en casos como los de K. L., L. C. y Camila. La guía nacional se modificó en junio de 2025 y su alcance sigue en debate.",
+   "En conclusión, tener una excepción escrita en la ley no garantiza que se pueda ejercer. Por ello, es necesario que las normas sean claras y que el personal de salud las conozca y las aplique. Bueno lectores, aquí concluye este artículo. Espero que se hayan informado sobre este tema y, si les agradó el contenido, no olviden compartirlo con sus contactos."
+  ],
+  "f": [
+   [
+    "Código Penal, art. 119",
+    "https://juris.pe/?p=52765"
+   ],
+   [
+    "Defensoría del Pueblo (2021)",
+    "https://www.defensoria.gob.pe/?p=76397"
+   ]
+  ]
+ },
+ {
+  "t": "Prohibir no es lo mismo que evitar",
+  "p": [
+   "¿Sabías que, según la Organización Mundial de la Salud (OMS), restringir el aborto no reduce el número de abortos? Bienvenidos a la revista «Entre la vida y el derecho». En este artículo se explicarán las principales consecuencias de penalizar o despenalizar el aborto.",
+   "En primer lugar, la penalización empuja a la clandestinidad. La OMS advierte que las restricciones hacen más probable que mujeres y adolescentes recurran a procedimientos inseguros. En los países más restrictivos solo 1 de cada 4 abortos es seguro, frente a casi 9 de cada 10 donde es ampliamente legal.",
+   "En segundo lugar, hay un costo en salud pública y en vidas. Los abortos inseguros causan alrededor de 39 000 muertes al año en el mundo y llevan a millones de mujeres a hospitalizarse por complicaciones. Estas muertes forman parte de la mortalidad materna que se puede prevenir.",
+   "Por último, despenalizar no resuelve todo por sí solo. La OMS recomienda acompañarlo con educación sexual, anticonceptivos, planificación familiar y servicios de calidad. Por su parte, quienes se oponen a la despenalización sostienen que la ley cumple un papel de protección de la vida del concebido y que el Estado debe invertir en prevención y apoyo a la gestante.",
+   "En conclusión, la evidencia sanitaria indica que la prohibición no elimina el aborto y sí influye en la seguridad con que se practica, mientras que el debate ético sobre la protección del concebido sigue abierto. Bueno lectores, aquí concluye este artículo. Espero que se hayan informado sobre este tema y, si les agradó el contenido, no olviden compartirlo con sus contactos."
+  ],
+  "f": [
+   [
+    "OPS/OMS: directrices sobre aborto (2022)",
+    "https://www.paho.org/es/noticias/9-3-2022-oms-publica-nuevas-directrices-sobre-aborto-para-ayudar-paises-prestar-atencion"
+   ]
+  ]
+ },
+ {
+  "t": "Una vida que también cuenta",
+  "p": [
+   "¿Sabías que la Constitución del Perú reconoce al concebido como sujeto de derecho en todo cuanto le favorece? Bienvenidos a la revista «Entre la vida y el derecho». En este artículo se explicarán los principales argumentos de quienes se oponen al aborto.",
+   "En primer lugar, está el derecho a la vida. Quienes defienden esta postura sostienen que la vida humana comienza en la concepción y que merece protección desde entonces. Se apoyan en el artículo 2 de la Constitución y en el artículo 4 de la Convención Americana sobre Derechos Humanos, que protege la vida, en general, a partir de la concepción.",
+   "En segundo lugar, existen razones éticas y religiosas. Desde esta mirada, la dignidad de una persona no depende de su edad, su desarrollo ni las circunstancias en que fue concebida. La Iglesia católica y diversas iglesias evangélicas comparten esta posición, aunque también hay personas no creyentes que la defienden con argumentos filosóficos.",
+   "Por último, está la objeción de conciencia. Algunos profesionales de la salud no desean participar en un aborto porque va contra sus convicciones. La guía nacional modificada en 2025 pide que la declaren por escrito y que el establecimiento designe un reemplazo, para que la atención permitida por ley no se interrumpa.",
+   "En conclusión, para esta postura el desafío es proteger dos vidas: acompañar a la gestante con salud, apoyo psicológico, protección frente a la violencia y alternativas como la adopción. Quienes opinan distinto responden que esta protección no puede imponerse sobre la salud y la decisión de la mujer. Bueno lectores, aquí concluye este artículo. Espero que se hayan informado sobre este tema y, si les agradó el contenido, no olviden compartirlo con sus contactos."
+  ],
+  "f": [
+   [
+    "Congreso: derechos del concebido y aborto (PDF)",
+    "https://www.congreso.gob.pe/Docs/DGP/DIDP/files/nir_29_derechos_del_concebido_y_derecho_al_aborto.pdf"
+   ],
+   [
+    "Guía nacional modificada (La República)",
+    "https://larepublica.pe/sociedad/2025/07/03/ninas-no-madres-nueva-guia-del-minsa-reconoce-el-derecho-a-acceder-al-aborto-terapeutico-cuando-la-vida-o-salud-de-las-menores-esta-en-riesgo-ntpe-63480"
+   ]
+  ]
+ },
+ {
+  "t": "Decidir sin arriesgar la vida",
+  "p": [
+   "¿Sabías que en 2023 un comité de las Naciones Unidas halló que el Perú vulneró los derechos de Camila, una niña de 13 años embarazada tras ser violada por su padre? Bienvenidos a la revista «Entre la vida y el derecho». En este artículo se explicarán los principales argumentos a favor de despenalizar el aborto.",
+   "En primer lugar, está la autonomía. Quienes defienden esta postura sostienen que la mujer debe poder decidir sobre su cuerpo, su salud y su proyecto de vida, y que obligarla a continuar un embarazo afecta su dignidad.",
+   "En segundo lugar, está la salud pública. La prohibición no impide los abortos, pero sí lleva a muchas mujeres a realizarlos en la clandestinidad. Las más expuestas son las que no pueden pagar una atención segura. Por eso, la OMS recomienda despenalizarlo.",
+   "Por último, están los casos de violación y de riesgo para la gestante. El aborto por violación sigue siendo delito en el Perú, y aun cuando hay riesgo para la vida o la salud, caso que la ley sí permite, algunas pacientes encuentran negativas o demoras. Para esta postura, forzar la maternidad de una víctima prolonga el daño sufrido.",
+   "En conclusión, quienes apoyan la despenalización piden que ninguna mujer sea perseguida por decidir y que la atención sea segura, informada y respetuosa. Quienes opinan distinto responden que la vida del concebido también debe ser protegida por la ley. Bueno lectores, aquí concluye este artículo. Espero que se hayan informado sobre este tema y, si les agradó el contenido, no olviden compartirlo con sus contactos."
+  ],
+  "f": [
+   [
+    "Human Rights Watch: caso Camila",
+    "https://www.hrw.org/es/news/2023/06/21/peru-debe-brindar-atencion-reproductiva-integral-las-ninas"
+   ],
+   [
+    "OPS/OMS (2022)",
+    "https://www.paho.org/es/noticias/9-3-2022-oms-publica-nuevas-directrices-sobre-aborto-para-ayudar-paises-prestar-atencion"
+   ]
+  ]
+ },
+ {
+  "t": "El mapa de la desigualdad",
+  "p": [
+   "¿Sabías que, en una encuesta de 2018, el 19 % de las peruanas de zonas urbanas entre 18 y 49 años dijo haberse realizado un aborto? Bienvenidos a la revista «Entre la vida y el derecho». En este artículo se explicará cómo cambia esta realidad entre las regiones del Perú.",
+   "En primer lugar, las cifras no son iguales en todo el país. Según la encuesta del Instituto de Opinión Pública de la PUCP, encargada por Promsex, Oriente registra 26 %, Sur 21 %, Centro 19 %, Lima y Callao 17 % y Norte 14 %. Son datos declarados por las encuestadas, con un margen de error de 4,5 puntos por macrorregión, por lo que las diferencias pequeñas deben leerse con cuidado. Tampoco incluyen a las mujeres rurales.",
+   "En segundo lugar, la distancia y la falta de recursos pesan. En la Amazonía, la dispersión geográfica, las desigualdades sociales y las barreras culturales limitan el acceso a la salud sexual y reproductiva. A ello se suma el idioma: la Defensoría del Pueblo halló que el 87 % de los establecimientos de segundo nivel supervisados no contaba con personal que hablara la lengua predominante.",
+   "Por último, la clandestinidad trae riesgos. En la misma encuesta, el 42 % no acudió a un profesional de salud para abortar. Además, la falta de información y el desconocimiento de la guía de aborto terapéutico pueden retrasar incluso la atención que la ley permite.",
+   "En conclusión, el lugar donde vive una mujer influye en la atención que puede recibir. Por ello, se necesitan más personal capacitado, información clara y servicios cercanos en las provincias. Bueno lectores, aquí concluye este artículo. Espero que se hayan informado sobre este tema y, si les agradó el contenido, no olviden compartirlo con sus contactos."
+  ],
+  "f": [
+   [
+    "Promsex / IOP-PUCP: El aborto en cifras (PDF)",
+    "https://promsex.org/wp-content/uploads/2019/02/EncuestaAbortoDiptico.pdf"
+   ],
+   [
+    "OPS: brechas en la Amazonía (2026)",
+    "https://www.paho.org/es/noticias/3-8-2026-minsa-ops-fortalecen-servicios-salud-sexual-reproductiva-para-cerrar-brechas-que"
+   ],
+   [
+    "Defensoría del Pueblo (2021)",
+    "https://www.defensoria.gob.pe/?p=76397"
+   ]
+  ]
+ }
+];
 $("#arts").innerHTML=P.map(function(p,i){
   return '<article class="art" id="a'+i+'" style="--c:'+p.c+'"><div class="in">'+
    '<div class="lc"><div class="giant" data-sp="'+(i%2?-0.08:0.08)+'">'+(i+1)+'</div><div class="ill rv" role="img" aria-label="Ilustración sobre el tema">'+IL[i]+'</div></div>'+
    '<div class="rv"><div class="who"><img class="mini" src="'+AV[i]+'" alt="">'+p.n+' · '+p.r+'</div>'+
    '<h2>'+p.t+'</h2><p class="lead">'+p.lead+'</p>'+'<div class="dq"><b>De qué va este tema</b><p>'+DS[i]+'</p></div>'+(p.x||'')+
-   '<div class="more" id="m'+i+'">'+BD(p,i).map(function(x){return "<p>"+x+"</p>"}).join("")+'</div>'+
+   '<div class="more" id="m'+i+'">'+AR(p,i)+BD(p,i).map(function(x){return "<p>"+x+"</p>"}).join("")+'</div>'+
    '<div class="btns"><button class="btn" data-i="'+i+'" aria-expanded="false" aria-controls="m'+i+'">Seguir leyendo</button>'+
    '<a class="btn yt" href="'+p.yt+'" target="_blank" rel="noopener">▶ Ver en YouTube</a></div></div>'+
   '</div></article>';
@@ -278,10 +381,16 @@ document.addEventListener("click",function(e){
   m.style.maxHeight=open?"0":m.scrollHeight+"px";
   b.setAttribute("aria-expanded",String(!open));
   b.textContent=open?"Seguir leyendo":"Cerrar";
+  if(open)document.getElementById("a"+b.dataset.i).scrollIntoView();
 });
+addEventListener("resize",function(){document.querySelectorAll('button[data-i][aria-expanded="true"]').forEach(function(b){var m=document.getElementById("m"+b.dataset.i);m.style.maxHeight=m.scrollHeight+"px"})});
 
 var BIO=["Soy Jhon, estudiante del tercer ciclo de Ingeniería de Sistemas en la UNTELS. Lo que más me gusta es programar y ver cómo un código se convierte en un software que funciona. Cuando no estoy en clases hago deporte, salgo con mis amigos o paso tiempo con mi familia.","Hola, soy Bryan. Estoy en el tercer ciclo de Ingeniería de Sistemas en la UNTELS y la tecnología me apasiona, sobre todo la programación y el desarrollo de software. Fuera de la universidad me mantengo activo con el deporte y disfruto compartir con mis amigos y mi familia.","Vivo en San Juan de Miraflores y estudio Ingeniería de Sistemas en la UNTELS. Me interesan la programación y las tecnologías emergentes, y quiero seguir fortaleciendo lo que sé de desarrollo de software. Para mí, ser ingeniero también es entender los problemas, comparar alternativas y crear soluciones eficientes.","Soy Alvaro y estudio Ingeniería de Sistemas en la UNTELS. En mi formación aprendí lo importante que es investigar los problemas que afectan a la sociedad. Creo que mirar un tema social desde distintos ángulos nos ayuda a formarnos una opinión más informada.","Soy Fabrizio, estudiante de Ingeniería de Sistemas en la UNTELS. Me gusta la programación y el desarrollo de software; ahora llevo Taller de Programación 1, donde trabajo con Java. Pienso que los temas sociales hay que investigarlos en fuentes confiables antes de opinar."];
 var LEC=[["Código Penal, art. 114: autoaborto y concordancias (LP Derecho)", "https://lpderecho.pe/articulo-114-del-codigo-penal-autoaborto/"], ["Código Penal, art. 119: aborto terapéutico y jurisprudencia (Juris.pe)", "https://juris.pe/?p=52765"], ["Guía técnica del Minsa sobre aborto terapéutico, RM 486-2014 (PDF)", "https://www.diresapuno.gob.pe/wp-content/uploads/2021/05/RM-486-2014-GTN-DE-ABORTO-TERAPEUTICO.pdf"], ["Modificación de la guía técnica, RM 427-2025/MINSA (El Peruano)", "https://busquedas.elperuano.pe/dispositivo/NL/2413707-1"], ["ENDES 2024 Lima Metropolitana: salud reproductiva y materna (INEI, PDF)", "https://proyectos.inei.gob.pe/endes/2024/departamentales/Endes15/pdf/Lima_Metropolitana.pdf"], ["Defensoría del Pueblo y UNFPA: atención a niñas víctimas de violencia sexual (Gestión)", "https://gestion.pe/peru/urge-dar-atencion-integral-de-salud-a-ninas-victimas-de-violaciones-en-peru-noticia/"], ["Organización Mundial de la Salud: aborto (ficha descriptiva)", "https://www.who.int/es/news-room/fact-sheets/detail/abortion"]];
+
+function AR(p,i){var a=ART[i];return '<div class="arti"><h3>'+a.t+'</h3>'+a.p.map(function(x){return '<p>'+x+'</p>'}).join("")+
+ '<p class="firma">Redactado por '+p.n+'</p><p class="fts">Fuentes: '+a.f.map(function(f){return '<a href="'+f[1]+'" target="_blank" rel="noopener">'+f[0]+'</a>'}).join(" · ")+'</p></div>'+
+ '<p class="why">Por qué elegí este tema</p>'}
 
 function BD(p,i){return p.b}
 var VT=["Aborto terapéutico en Perú: ¿es legal y quién protege los datos de las pacientes?", "Detrás de las sombras: así funciona el aborto clandestino en el Perú", "El aborto: serie La cultura de la vida, cuestiones de bioética", "El aborto en cifras: encuesta a mujeres en el Perú", "Abortos clandestinos al descubierto (¡Paren Todo!)"];
